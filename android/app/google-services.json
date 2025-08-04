@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "726178399859",
+    "project_id": "movie-booking-app-fa9ca",
+    "storage_bucket": "movie-booking-app-fa9ca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:726178399859:android:213350ac9a396047060c06",
+        "android_client_info": {
+          "package_name": "com.example.movie_booking_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1nB21LsMnA4S4WY9SeyASyN1qFQmAgNI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
